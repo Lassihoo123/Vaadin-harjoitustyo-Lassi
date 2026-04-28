@@ -1,0 +1,40 @@
+/* Globaalit tyylit - oma väripaletti, fontti, kaarevuus */
+html {
+    --lumo-primary-color: #2e7d32;
+    --lumo-primary-color-50pct: rgba(46, 125, 50, 0.5);
+    --lumo-primary-text-color: #1b5e20;
+    --lumo-font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+    --lumo-border-radius-m: 10px;
+    --lumo-border-radius-l: 14px;
+    --lumo-button-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Näkymäkohtainen CSS - vaikuttaa vain hakunäkymässä useampaan komponenttiin */
+.search-view vaadin-text-field,
+.search-view vaadin-date-picker,
+.search-view vaadin-combo-box {
+    --vaadin-input-field-border-radius: 12px;
+    --vaadin-input-field-background: #f0f9f0;
+}
+
+.search-view vaadin-button {
+    background-color: var(--lumo-primary-color);
+    color: white;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* hover- ja focus-tilat + transition (kohta tyylit 5) */
+.search-view vaadin-button:hover {
+    transform: scale(1.03);
+    box-shadow: 0 4px 12px rgba(46, 125, 50, 0.3);
+}
+
+.search-view vaadin-button:focus {
+    outline: 2px solid var(--lumo-primary-color);
+    outline-offset: 2px;
+}
+
+/* Login-näkymä */
+.login-view {
+    background: linear-gradient(135deg, #2e7d32 0%, #66bb6a 100%);
+}
