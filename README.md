@@ -300,5 +300,5 @@ Kaksi vaadittua käyttäjää (admin/admin123 ja user/user123) plus super/super1
 
 Yhteensä 21 vaatimusta täytetty, tavoite arvosana 3
 
-✅ Projekti julkaistu osoitteessa: *(lisää tähän GitHub-repon URL kun se on tehty)*
+✅ Projekti julkaistu osoitteessa: https://github.com/Lassihoo123/Vaadin-harjoitustyo-Lassi
 
